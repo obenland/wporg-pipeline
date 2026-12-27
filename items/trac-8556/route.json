@@ -1,0 +1,8 @@
+{
+  "repo": null,
+  "status": "skip",
+  "summary": "Plugin Directory: The previous versions dropdown has no accessible name",
+  "reason": "has an open PR",
+  "pr": "https://github.com/WordPress/wordpress.org/pull/1568",
+  "updated": "2026-12-27T19:51:59Z"
+}

@@ -1,0 +1,8 @@
+{
+  "repo": null,
+  "status": "skip",
+  "summary": "Add localized installer language chooser label and page title to the Translation API",
+  "reason": "has an open PR",
+  "pr": "https://github.com/WordPress/wordpress.org/pull/1569",
+  "updated": "2026-12-28T01:51:54Z"
+}

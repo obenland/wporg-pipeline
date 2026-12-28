@@ -1,0 +1,8 @@
+{
+  "status": "needs-decision",
+  "reason": "The only recent change that stops support reps from resolving topics is the deliberate restriction on flagged users in [15807] (#5723); in a test on trunk, an unflagged support rep could still resolve a topic and a flagged one could not. Whether the reporter's accounts are flagged is not known.",
+  "evidence": "User_Moderation\\Plugin::user_can_resolve() in wporg-bbp-user-moderation, added in https://github.com/WordPress/wordpress.org/pull/1293",
+  "question": "Should a plugin's support reps be able to mark other people's topics as resolved while their account is flagged for moderation, which [15807] stopped on 2026-12-15?",
+  "recommendation": "Keep the restriction, since #5723 asked for it so a topic is not shown as resolved while the reply explaining it is still held; ask the reporter for an affected username and topic URL, and have a forum moderator check whether that account is flagged.",
+  "updated": "2026-12-28T14:19:54Z"
+}

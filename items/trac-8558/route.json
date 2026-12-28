@@ -1,0 +1,9 @@
+{
+  "repo": "wordpress.org",
+  "status": "routed",
+  "summary": "Plugin Support representatives can no longer mark support topics as resolved",
+  "path": "wordpress.org/public_html/wp-content/plugins/support-forums/inc/class-directory-compat.php",
+  "reason": "The support-forums plugin grants support reps topic resolution on plugin forums (user_can_resolve), used by wporg-bbp-topic-resolution in the same repository.",
+  "ticket_updated": "2026-12-28T11:58:54Z",
+  "updated": "2026-12-28T13:52:17Z"
+}

@@ -1,0 +1,8 @@
+{
+  "repo": null,
+  "status": "skip",
+  "summary": "Reduce unnecessary CPU, memory, query, and alloptions overhead across WordPress.org",
+  "reason": "has a patch",
+  "pr": "https://meta.trac.wordpress.org/ticket/8560",
+  "updated": "2026-12-29T01:52:30Z"
+}

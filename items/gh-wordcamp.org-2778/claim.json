@@ -1,6 +1,11 @@
 {
-  "status": "working",
+  "status": "pr-open",
   "repo": "wordcamp.org",
-  "run": "cse_01YBAW4vT1wdGPecURrCka4r",
-  "updated": "2026-12-30T07:36:37Z"
+  "pr": "https://github.com/WordPress/wordcamp.org/pull/2784",
+  "risk": "needs-review",
+  "props": [
+    "raicem"
+  ],
+  "props_verified": null,
+  "updated": "2026-12-30T07:50:12Z"
 }

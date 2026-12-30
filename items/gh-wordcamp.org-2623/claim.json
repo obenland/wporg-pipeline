@@ -1,5 +1,5 @@
 {
-  "status": "pr-open",
+  "status": "done",
   "repo": "wordcamp.org",
   "pr": "https://github.com/WordPress/wordcamp.org/pull/2625",
   "risk": "needs-review",
@@ -7,5 +7,6 @@
     "cpojha"
   ],
   "props_verified": true,
-  "updated": "2026-12-13T07:52:26Z"
+  "updated": "2026-12-30T18:35:10Z",
+  "outcome": "merged"
 }

@@ -1,5 +1,6 @@
 {
-  "status": "ready",
-  "reason": "The badge generator emits badges only for attendees (template-badges.php loop and generate_csv() in indesign-badges.php); append a page's worth of blank badges/CSV rows at the end, as the committer specified.",
-  "updated": "2026-11-23T07:29:18Z"
+  "status": "skip",
+  "reason": "has an open PR",
+  "pr": "https://github.com/WordPress/wordcamp.org/pull/2772",
+  "updated": "2026-12-30T07:25:56Z"
 }

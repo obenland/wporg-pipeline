@@ -1,0 +1,7 @@
+{
+  "status": "needs-decision",
+  "reason": "The request adds a public submission queue and author-facing status, which needs a team to agree to review it before anything is built.",
+  "question": "Will a named person or team review curation requests from pattern authors? Curated patterns are the ones tagged `core`, which WordPress sites also load by default in the editor, and so far they all come from the wordpressdotorg account, so approving a contributor's pattern would also send it to WordPress sites.",
+  "recommendation": "Not until named curators agree to review the requests, because a new stream of public submissions has waited for reviewers before (https://meta.trac.wordpress.org/ticket/6917); once they do, start with a request button for the pattern's author and a queue only curators see, and leave the public status labels for later.",
+  "updated": "2026-12-30T04:20:18Z"
+}

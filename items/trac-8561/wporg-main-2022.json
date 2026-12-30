@@ -1,0 +1,5 @@
+{
+  "status": "wrong-repo",
+  "reason": "The api.wordpress.org/stats/locale/1.0/ response itself groups locales under about 0.1% into \"Others\" (52 rows, checked 2026-12-30), and page-stats.js already lists every row it receives; the change belongs in the private API code first, and the reporter offered the theme PR once the data is there.",
+  "updated": "2026-12-30T23:12:14Z"
+}

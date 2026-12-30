@@ -1,0 +1,9 @@
+{
+  "repo": "wporg-main-2022",
+  "status": "routed",
+  "summary": "Statistics page: show all locales in the table view",
+  "path": "source/wp-content/themes/wporg-main-2022/js/page-stats.js",
+  "reason": "The stats chart and table are rendered by this theme script; the full locale data would have to come from the stats API, whose code is not in any checkout.",
+  "ticket_updated": "",
+  "updated": "2026-12-30T01:52:28Z"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "needs-decision",
+  "reason": "Bounded enhancement, but no maintainer has endorsed it, and the reporter offers to write the PR and asks for it to follow PR #24, which rewrites the same results screen and is still open.",
+  "question": "Should the orientation results show one pathway guide per team below the current link, and if so, should the reporter (melbos) write it after PR #24, as they offered, or should the pipeline do it now?",
+  "recommendation": "Accept it and let the reporter open the PR once #24 is decided: it gives newcomers a concrete first step using guides that already exist (all 12 proposed links work), and doing it now would conflict with #24 and preempt a contributor who volunteered.",
+  "updated": "2026-12-31T18:48:48Z"
+}

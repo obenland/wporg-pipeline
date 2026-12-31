@@ -1,0 +1,7 @@
+{
+  "status": "needs-decision",
+  "reason": "The approach is still being shaped by maintainers, and it needs a paid Luma account and API key.",
+  "question": "The thread says this request comes from Matt, through the events team. Should groups get a first version that syncs only a count of Luma registrations onto a linked group event, using one central WordPress calendar on Luma Plus ($59/month), and who would own that account and its API key?",
+  "recommendation": "Yes, start with the count-only sync for one group and leave the CampTix import for later, because annezazu agreed a count is enough for groups and it stores no guest names or emails.",
+  "updated": "2026-12-31T07:34:32Z"
+}

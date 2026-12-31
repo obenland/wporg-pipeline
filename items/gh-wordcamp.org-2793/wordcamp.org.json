@@ -1,0 +1,5 @@
+{
+  "status": "skip",
+  "reason": "The reporter says in the parent issue (#2791) that they will send one PR per sub-issue from a working branch that already fixes this one; no PR for it is open yet.",
+  "updated": "2026-12-31T07:34:30Z"
+}

@@ -2,7 +2,7 @@
   "repo": null,
   "status": "skip",
   "summary": "Reduce unnecessary CPU, memory, query, and alloptions overhead across WordPress.org",
-  "reason": "has a patch",
-  "pr": "https://meta.trac.wordpress.org/ticket/8560",
-  "updated": "2026-12-29T01:52:30Z"
+  "reason": "has an open PR",
+  "pr": "https://github.com/WordPress/wordpress.org/pull/1593",
+  "updated": "2027-01-02T01:52:27Z"
 }
